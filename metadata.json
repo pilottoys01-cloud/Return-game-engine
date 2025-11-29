@@ -1,0 +1,5 @@
+{
+  "name": "Return Game Engine",
+  "description": "Motor de juegos web Return. Crea juegos 2D/3D con soporte Multiplayer Online, scripting visual y exportación web.",
+  "requestFramePermissions": []
+}
